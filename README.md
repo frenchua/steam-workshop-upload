@@ -2,7 +2,8 @@
 
 A GitHub Action that updates an existing Steam Workshop item with SteamCMD.
 
-It is a **composite** action: SteamCMD is installed and run directly on the runner, not
+Based on [steam-workshop-deploy](https://github.com/m00nl1ght-dev/steam-workshop-deploy) by [m00nl1ght-dev](https://github.com/m00nl1ght-dev), but
+this is a **composite** action, rather than a docker action: SteamCMD is installed and run directly on the runner, not
 inside a container. That is the whole point of this action — see
 [Why not a container](#why-not-a-container).
 
